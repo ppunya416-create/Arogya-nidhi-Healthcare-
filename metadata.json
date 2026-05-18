@@ -1,0 +1,6 @@
+{
+  "name": "Arogya-Nidhi",
+  "description": "A digital counselor and health scheme eligibility checker for rural families. Find eligible schemes, required documents, and nearby hospitals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
